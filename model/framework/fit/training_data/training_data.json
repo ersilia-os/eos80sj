@@ -1,0 +1,71 @@
+{
+  "eos_id": "eos80sj",
+  "slug": "annalog",
+  "task": "Sampling",
+  "subtask": "Generation",
+  "status": "pointers_only",
+  "caveat": "The pairs are molecules tested in the same ChEMBL 33 assay and carry no activity labels. In the Zenodo deposit the validation files are copies of the training files, so the paper's validation split is not published.",
+  "licence_note": "The Zenodo deposit is CC BY 4.0. The pairs come from ChEMBL 33, which is CC BY-SA 3.0.",
+  "label_origin": "none",
+  "negatives": "none",
+  "training_subset": "none",
+  "data_match": "none",
+  "libraries": [
+    {
+      "name": "annalog-lev-extended",
+      "status": "pointer",
+      "dataset_role": "generative-training",
+      "dataset": "ANNalog Lev_extended training set: pairs of molecules from the same ChEMBL 33 assay",
+      "label_type": "none",
+      "reason_code": "public_dataset",
+      "reason": "Public file (322 MB zip, about 1 GB unzipped), so it is linked.",
+      "dataset_url": "https://zenodo.org/records/17148777/files/Lev_extended_training_set.zip",
+      "data_license": "CC-BY-4.0",
+      "data_license_source": "https://zenodo.org/records/17148777",
+      "data_license_basis": "deposit-metadata",
+      "evidence": "The shipped Lev_extended.pt and vocabulary are identical to the authors' files (sha256 9e22e755, 4e0330ab); in the zip (md5 d854f108), train.src has 4,869,160 lines. Paper (10.1186/s13321-026-01186-6), Methods.",
+      "confidence": "high",
+      "note": "486,916 molecule pairs, each written as 10 SMILES pairs. Up to 600 Da, up to 7 rotatable bonds, only C, N, H, O, S, F, Cl and Br. The number of molecules is not given."
+    }
+  ],
+  "approvals": [
+    {
+      "gate": "data",
+      "decision": "pointer only",
+      "by": "GemmaTuron",
+      "date": "2026-12-03",
+      "note": "approved in batch review"
+    },
+    {
+      "gate": "mapping",
+      "decision": "ok",
+      "by": "GemmaTuron",
+      "date": "2026-12-03",
+      "note": "generative-training; approved in batch review"
+    },
+    {
+      "gate": "licence",
+      "decision": "CC-BY-4.0, note ChEMBL",
+      "by": "GemmaTuron",
+      "date": "2026-12-03",
+      "note": "as eos1tt2; approved in batch review"
+    },
+    {
+      "gate": "bucket",
+      "decision": "public",
+      "by": "GemmaTuron",
+      "date": "2026-12-03"
+    },
+    {
+      "gate": "upload",
+      "decision": "upload and push",
+      "by": "GemmaTuron",
+      "date": "2026-12-03"
+    }
+  ],
+  "migration": {
+    "from": "December 2026 record (training_data.json with provenance table)",
+    "collected": "December 2026",
+    "converted": "2026-12-24"
+  }
+}
